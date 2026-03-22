@@ -1,0 +1,19 @@
+variable "project_id" {
+  type        = string
+  description = "L'ID du projet GCP"
+}
+
+variable "region" {
+  type    = string
+  default = "europe-west1"
+}
+
+variable "zone" {
+  type    = string
+  default = "europe-west1-b"
+}
+
+variable "ssh_user" {
+  type    = string
+  default = "ansible"
+}
